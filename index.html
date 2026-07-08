@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEASA · Financing Guide</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- LOGIN GATE -->
+<div id="gate">
+  <div class="gate-card">
+    <div class="gate-mark">DEASA</div>
+    <h1>Financing Guide</h1>
+    <p class="gate-sub">Internal access — Financing Manager</p>
+    <form id="gate-form" autocomplete="off">
+      <input type="password" id="gate-password" placeholder="Password" autocomplete="new-password">
+      <button type="submit">Enter</button>
+    </form>
+    <p id="gate-error">Incorrect password.</p>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="brand" onclick="navigate('#/')">
+      <span class="brand-mark">DEASA</span>
+      <span class="brand-sub">Financing Manager</span>
+    </div>
+    <nav>
+      <a href="#/" class="nav-link" data-route="/">Lenders</a>
+      <a href="#/glossary" class="nav-link" data-route="/glossary">Glossary</a>
+    </nav>
+  </header>
+
+  <main id="view"></main>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
